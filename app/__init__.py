@@ -1,0 +1,1 @@
+"""Vectorator desktop application."""
